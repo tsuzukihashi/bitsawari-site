@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja" data-title-ja="ビットさわり｜ビットを見て押して確かめる、16進・2進のビット電卓" data-title-en="Bit Poke | Hex &amp; binary bit tool you can tap">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"ja"],p="en";for(var i=0;i<l.length;i++){var c=String(l[i]).toLowerCase();if(c.indexOf("ja")===0){p="ja";break}if(c.indexOf("en")===0){p="en";break}}var d=document.documentElement;d.lang=p;var t=d.getAttribute("data-title-"+p);if(t){document.title=t}})();</script>
+<title>ビットさわり｜ビットを見て押して確かめる、16進・2進のビット電卓</title>
+<meta name="description" content="8〜64 ビットの値を 16進・10進・8進・2進で同時に見て、ビットの格子を押して反転。AND・OR・XOR・シフト・マスクの記憶・浮動小数の分解・フィールド分け。買い切り・広告なし・通信なし。 / See 8 to 64-bit values in hex, decimal, octal and binary at once and tap the bit grid to flip bits. AND, OR, XOR, shifts, saved masks, floating-point breakdown, register fields. One purchase, no ads, no network.">
+<meta property="og:title" content="ビットさわり｜ビットを見て押して確かめる、16進・2進のビット電卓">
+<meta property="og:description" content="8〜64 ビットの値を 16進・10進・8進・2進で同時に見て、ビットの格子を押して反転。AND・OR・XOR・シフト・マスクの記憶・浮動小数の分解・フィールド分け。買い切り・広告なし・通信なし。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bitsawari.tsuzukit.com/">
+<meta property="og:image" content="https://bitsawari.tsuzukit.com/assets/og.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div data-l="ja" lang="ja">
+<header class="site"><div class="wrap">
+<a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">ビットさわり</a>
+<nav class="site"><a href="./">紹介</a><a href="support.html">使い方</a><a href="privacy.html">プライバシー</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div>
+<p class="eyebrow">値のビットを、指で直接さわる</p>
+<h1>ビットを見て、<br>押して、確かめる。</h1>
+<p class="lead">8・16・32・64 ビットの値を、16進・10進・8進・2進で同時に見て、ビットの格子を押すと1つずつ反転します。式を打つ電卓ではなく、レジスタやフラグの中身を見て触るための作業台です。</p>
+<a class="cta" href="#store" id="store">App Store・Google Play で配信予定</a>
+<p class="note">買い切りで全部の機能が使え、アプリ内課金・サブスクリプション・広告はありません。アカウントも要らず、通信もしません。値もマスクも、この端末の中だけに置きます。</p>
+</div>
+<img src="assets/hero.jpg" alt="ビットのタイルが並び、1つを指が押しているイラスト" width="360">
+</section>
+
+<h2>こんな困りごとのために</h2>
+<div class="grid two">
+<div class="card"><h3>レジスタの中身を目で確かめたい</h3><p>値を 16進・10進・8進・2進で同時に表示。ビットの格子を押すだけで、1ビットずつ反転できます。</p></div>
+<div class="card"><h3>マスク値をいちいち打ちたくない</h3><p>よく使うマスクに名前を付けて覚えると、1回押すだけで相手の数になります。</p></div>
+<div class="card"><h3>浮動小数のビットが読めない</h3><p>32・64 ビットを符号・指数・仮数に色分け。3.14159 のような小数からビットも作れます。</p></div>
+<div class="card"><h3>iPad や外付けキーボードでも使いたい</h3><p>iPad は縦横どちらでも、外付けキーボードはそのまま打てます。広告はありません。</p></div>
+</div>
+
+<h2>できること</h2>
+<table>
+<tr><th>ビットの格子</th><td>押すと反転、なぞると同じ向きにそろえる。変わったビットは橙の縁で光り、ひとつ戻せる。幅 8・16・32・64、符号あり・なし</td></tr>
+<tr><th>演算</th><td>AND・OR・XOR・足し算・引き算・シフト（論理・算術）・回転・NOT・NEG・バイトの入れかえ・ビット並びの反転。繰り上がり C と桁あふれ V も表示</td></tr>
+<tr><th>マスク</th><td>名前を付けて覚える。書き出して別の端末に取りこめる</td></tr>
+<tr><th>バイト</th><td>リトル・ビッグエンディアンの並びを切りかえて確認</td></tr>
+<tr><th>浮動小数</th><td>IEEE 754 の符号・指数・仮数。ゼロ・非正規化数・無限大・NaN の種類も表示</td></tr>
+<tr><th>フィールド</th><td>レジスタを名前つきのビット範囲に分けて色分け。色 ARGB・RGB565・IPv4・パーミッション・ARM のフラグ・TCP のフラグが最初から入り、自分の割り当ても作れる</td></tr>
+</table>
+</main>
+<footer class="site"><div class="wrap">
+<p><a href="./">紹介</a><a href="support.html">使い方とお問い合わせ</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a></p>
+<p>ビットさわりは、個人開発者の續橋涼（TsuzuKit）が作っているアプリです。</p>
+<p>© 2026 TsuzuKit</p>
+</div></footer>
+</div>
+<div data-l="en" lang="en">
+<header class="site"><div class="wrap">
+<a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">Bit Poke</a>
+<nav class="site"><a href="./">About</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div>
+<p class="eyebrow">Touch the bits of a value, directly</p>
+<h1>See the bits.<br>Tap them. Be sure.</h1>
+<p class="lead">See an 8, 16, 32 or 64-bit value in hex, decimal, octal and binary at once, and tap the bit grid to flip one bit at a time. Not an expression calculator: a workbench for looking at and touching registers and flags.</p>
+<a class="cta" href="#store" id="store">Coming to the App Store and Google Play</a>
+<p class="note">One purchase unlocks everything; no in-app purchases, subscriptions or ads. No account, no network. Values and masks stay on this device.</p>
+</div>
+<img src="assets/hero.jpg" alt="Illustration of bit tiles with a finger pressing one" width="360">
+</section>
+
+<h2>Made for these problems</h2>
+<div class="grid two">
+<div class="card"><h3>I want to see what's in a register</h3><p>The value is shown in hex, decimal, octal and binary together. Tap the bit grid to flip one bit at a time.</p></div>
+<div class="card"><h3>I'm tired of typing mask values</h3><p>Name the masks you use often and save them. One tap applies a mask.</p></div>
+<div class="card"><h3>I can't read floating-point bits</h3><p>32 and 64-bit values split into sign, exponent and mantissa, color-coded. Build bits from a decimal like 3.14159, too.</p></div>
+<div class="card"><h3>I want it on iPad and with a keyboard</h3><p>iPad works in both orientations, and an external keyboard types straight in. No ads.</p></div>
+</div>
+
+<h2>What it does</h2>
+<table>
+<tr><th>Bit grid</th><td>Tap to flip, drag to set the same way. Changed bits glow with an orange edge, and you can undo one step. Width 8/16/32/64, signed or unsigned</td></tr>
+<tr><th>Operations</th><td>AND, OR, XOR, add, subtract, shifts (logical and arithmetic), rotates, NOT, NEG, byte swap, bit reverse. Carry (C) and overflow (V) are shown</td></tr>
+<tr><th>Masks</th><td>Name and save them. Export and import on another device</td></tr>
+<tr><th>Bytes</th><td>Switch between little and big endian to check the memory layout</td></tr>
+<tr><th>Floating point</th><td>IEEE 754 sign, exponent and mantissa; zero, subnormal, infinity and NaN are identified</td></tr>
+<tr><th>Fields</th><td>Split a register into named bit ranges, color-coded. ARGB, RGB565, IPv4, permissions, ARM flags and TCP flags are built in, and you can make your own</td></tr>
+</table>
+</main>
+<footer class="site"><div class="wrap">
+<p><a href="./">About</a><a href="support.html">Help & Contact</a><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a></p>
+<p>Bit Poke is made by Ryo Tsuzukihashi, an independent developer (TsuzuKit).</p>
+<p>© 2026 TsuzuKit</p>
+</div></footer>
+</div>
+</body>
+</html>
