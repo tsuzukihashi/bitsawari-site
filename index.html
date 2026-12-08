@@ -43,8 +43,10 @@
 
 <h2>できること</h2>
 <table>
-<tr><th>ビットの格子</th><td>押すと反転、なぞると同じ向きにそろえる。変わったビットは橙の縁で光り、ひとつ戻せる。幅 8・16・32・64、符号あり・なし</td></tr>
-<tr><th>演算</th><td>AND・OR・XOR・足し算・引き算・シフト（論理・算術）・回転・NOT・NEG・バイトの入れかえ・ビット並びの反転。繰り上がり C と桁あふれ V も表示</td></tr>
+<tr><th>ビットの格子</th><td>押すと反転、横になぞると同じ向きにそろえる。変わったビットは橙の縁で光り、ひとつ戻せる。幅 8・16・32・64、符号あり・なし</td></tr>
+<tr><th>演算</th><td>AND・OR・XOR・足し算・引き算・シフト（SHL・SHR・SAR）・回転・NOT・NEG・バイトの入れかえ・ビット並びの反転。繰り上がり C と桁あふれ V も表示</td></tr>
+<tr><th>直前の演算</th><td>（iPhone・iPad）前の値・相手の数・後の値をビットの列で縦に並べ、変わった桁と決まり方を表示。コードに貼れる1行もコピー</td></tr>
+<tr><th>貼りつけて読む</th><td>（iPhone・iPad）ログやコードの1行から、0x1F・0b1010・8'hFF・バイト列・IPv4・#RRGGBB などの数を拾い、値か相手の数にする</td></tr>
 <tr><th>マスク</th><td>名前を付けて覚える。書き出して別の端末に取りこめる</td></tr>
 <tr><th>バイト</th><td>リトル・ビッグエンディアンの並びを切りかえて確認</td></tr>
 <tr><th>浮動小数</th><td>IEEE 754 の符号・指数・仮数。ゼロ・非正規化数・無限大・NaN の種類も表示</td></tr>
@@ -84,8 +86,10 @@
 
 <h2>What it does</h2>
 <table>
-<tr><th>Bit grid</th><td>Tap to flip, drag to set the same way. Changed bits glow with an orange edge, and you can undo one step. Width 8/16/32/64, signed or unsigned</td></tr>
-<tr><th>Operations</th><td>AND, OR, XOR, add, subtract, shifts (logical and arithmetic), rotates, NOT, NEG, byte swap, bit reverse. Carry (C) and overflow (V) are shown</td></tr>
+<tr><th>Bit grid</th><td>Tap to flip, swipe sideways to set the same way. Changed bits glow with an orange edge, and you can undo one step. Width 8/16/32/64, signed or unsigned</td></tr>
+<tr><th>Operations</th><td>AND, OR, XOR, add, subtract, shifts (SHL, SHR, SAR), rotates, NOT, NEG, byte swap, bit reverse. Carry (C) and overflow (V) are shown</td></tr>
+<tr><th>Last operation</th><td>(iPhone and iPad) The value before, the operand and the result lined up bit by bit, with the changed bits marked and the rule explained. Copy it as one line for a code comment</td></tr>
+<tr><th>Paste and read</th><td>(iPhone and iPad) Picks the numbers out of a log or code line (0x1F, 0b1010, 8'hFF, byte sequences, IPv4, #RRGGBB and more) and uses one as the value or the operand</td></tr>
 <tr><th>Masks</th><td>Name and save them. Export and import on another device</td></tr>
 <tr><th>Bytes</th><td>Switch between little and big endian to check the memory layout</td></tr>
 <tr><th>Floating point</th><td>IEEE 754 sign, exponent and mantissa; zero, subnormal, infinity and NaN are identified</td></tr>

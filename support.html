@@ -26,12 +26,15 @@
 <p class="eyebrow">HELP</p>
 <h1>使い方とお問い合わせ</h1>
 <h2>1. ビットを反転する</h2>
-<p>ホームのビットの格子を押すと、そのビットが反転します。指でなぞると、なぞったビットが同じ向きにそろいます。変わったビットは橙の縁で光り、［戻す］でひとつ戻せます。幅（8・16・32・64 ビット）と符号の有無は、値の近くで切りかえます。</p>
+<p>ホームのビットの格子を押すと、そのビットが反転します。横になぞると、なぞったビットが同じ向きにそろいます（縦に動かすと画面が流れます）。変わったビットは橙の縁で光り、［戻す］でひとつ戻せます。幅（8・16・32・64 ビット）と符号の有無は、値の近くで切りかえます。</p>
 <h2>2. 数を打つ</h2>
 <p>値の表示を押すと、16進・10進・8進・2進の専用キーが出ます。いまの進数で使えないキーは押せません。0x・0b・0o の頭や、空白・_・, の区切りもそのまま読みます。外付けキーボードでも打てます。</p>
 <h2>3. 演算とマスク</h2>
 <p>演算の帯から AND・OR・XOR・シフトなどを選び、相手の数を決めます。よく使うマスクは名前を付けて覚えると、1回押すだけで相手の数になります。</p>
-<h2>4. 浮動小数・フィールド</h2>
+<p>演算のあとは、ビットの見方の下に、前の値・相手の数・後の値がビットの列で並びます。［この1行をコピー］で、コードのコメントに貼れます。</p>
+<h2>4. 貼りつけて読む（iPhone・iPad）</h2>
+<p>ホーム左上のボタンを押し、ログやコードの1行を貼りつけます。見つかった数ごとに［値にする］か［相手の数にする］を選びます。読むのは 0x・0b・0o の頭、8'hFF、末尾の h、10進、数字と A〜F が混じる 16進、2桁ずつのバイト列、IPv4、#RRGGBB などです。</p>
+<h2>5. 浮動小数・フィールド</h2>
 <p>浮動小数の画面では、32・64 ビットを符号・指数・仮数に分けて見られます。フィールドの画面では、レジスタを名前つきのビット範囲に分けて、範囲ごとに値を打ち直せます。</p>
 <h2>よくあるご質問</h2>
 <h3>マスクやレイアウトを別の端末に移せますか</h3>
@@ -60,12 +63,15 @@
 <p class="eyebrow">HELP</p>
 <h1>Help &amp; Contact</h1>
 <h2>1. Flip a bit</h2>
-<p>Tap a bit in the grid on the home screen to flip it. Drag across bits to set them all the same way. Changed bits glow with an orange edge, and Undo goes back one step. Switch the width (8/16/32/64 bits) and signed/unsigned near the value.</p>
+<p>Tap a bit in the grid on the home screen to flip it. Swipe sideways across bits to set them all the same way (a vertical swipe scrolls the screen). Changed bits glow with an orange edge, and Undo goes back one step. Switch the width (8/16/32/64 bits) and signed/unsigned near the value.</p>
 <h2>2. Type a number</h2>
 <p>Tap the value to open dedicated keys for hex, decimal, octal and binary. Keys that don't fit the current radix are disabled. The 0x, 0b and 0o prefixes and the separators space, _ and , are read as is. An external keyboard works too.</p>
 <h2>3. Operations and masks</h2>
 <p>Pick AND, OR, XOR, a shift and so on from the operation bar, then set the other operand. Name and save masks you use often, and one tap applies them.</p>
-<h2>4. Floating point and fields</h2>
+<p>After an operation, the bit view shows the value before, the operand and the result lined up bit by bit. "Copy this line" gives you one line for a code comment.</p>
+<h2>4. Paste and read (iPhone and iPad)</h2>
+<p>Tap the button at the top left of the home screen and paste a line from a log or code. For each number found, choose "Use as value" or "Use as operand". It reads the 0x, 0b and 0o prefixes, 8'hFF, a trailing h, decimals, hex with both digits and A–F, two-digit byte sequences, IPv4, #RRGGBB and more.</p>
+<h2>5. Floating point and fields</h2>
 <p>The floating-point screen splits 32 and 64-bit values into sign, exponent and mantissa. The fields screen divides a register into named bit ranges, and you can retype each range's value.</p>
 <h2>FAQ</h2>
 <h3>Can I move my masks and layouts to another device?</h3>
